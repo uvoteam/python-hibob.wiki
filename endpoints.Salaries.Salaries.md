@@ -36,9 +36,20 @@ Creates a new salary entry for a given employee
   base_value (float):
 - `base_currency` _str_ - 3 letter currency code
 - `pay_period` _str_ - represents the period for this salary entry.
-  One of: Annual, Hourly, Daily, Weekly, Monthly
+  One of: 
+    - `Annual`
+    - `Hourly`
+    - `Daily`
+    - `Weekly`
+    - `Monthly`
 - `pay_frequency` _str_ - represents the frequency the salary is paid.
-  One of: Weekly, Monthly, Pro rata, Every two weeks, Twice a month, Four weekly
+  One of: 
+    - `Weekly`
+    - `Monthly`
+    - `Pro rata`
+    - `Every two weeks`
+    - `Twice a month`
+    - `Four weekly`
 
 **References**:
 
