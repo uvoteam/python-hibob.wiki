@@ -60,7 +60,7 @@ Api endpoint for payroll
 
 ***
 
-#### people `property`
+#### people
 
 Api endpoint for people
 
