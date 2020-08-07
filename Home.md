@@ -19,4 +19,4 @@ For example [people](https://github.com/uvoteam/python-hibob/wiki/endpoints.Peop
 people_list = driver.people.list()
 ```
 
-For more detailed info check other wiki pages - each of them contains detailed description of implemented methods and properties. Also reference links are included
+For more detailed info check other wiki pages - each of them contains detailed description of implemented methods and properties. Reference links are included too.
