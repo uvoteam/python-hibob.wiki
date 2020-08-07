@@ -86,7 +86,7 @@ Api endpoint for tasks
 
 **Returns**:
 
-  Instance of [`~endpoints.Tasks.Tasks`](https://github.com/uvoteam/python-hibob/wiki/endpoints.Tasks.Tasks)
+  Instance of [`endpoints.Tasks.Tasks`](https://github.com/uvoteam/python-hibob/wiki/endpoints.Tasks.Tasks)
 
 ***
 
@@ -96,4 +96,4 @@ Api endpoint for time off
 
 **Returns**:
 
-  Instance of [`~endpoints.TimeOff.TimeOff`](https://github.com/uvoteam/python-hibob/wiki/endpoints.TimeOff.TimeOff)
+  Instance of [`endpoints.TimeOff.TimeOff`](https://github.com/uvoteam/python-hibob/wiki/endpoints.TimeOff.TimeOff)
