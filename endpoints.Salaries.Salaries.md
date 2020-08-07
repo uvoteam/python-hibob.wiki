@@ -7,6 +7,7 @@
 ```
 
 List employee's salary history
+
 Returns a list of salary history entries for a given employee.
 
 **Arguments**:
