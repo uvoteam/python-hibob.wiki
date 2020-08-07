@@ -62,6 +62,11 @@ Api endpoint for payroll
 
 #### people
 
+```python
+ | @property
+ | people()
+```
+
 Api endpoint for people
 
 **Returns**:
@@ -71,6 +76,11 @@ Api endpoint for people
 ***
 
 #### reports
+
+```python
+ | @property
+ | reports()
+```
 
 Api endpoint for reports
 
@@ -82,6 +92,11 @@ Api endpoint for reports
 
 #### tasks
 
+```python
+ | @property
+ | tasks()
+```
+
 Api endpoint for tasks
 
 **Returns**:
@@ -91,6 +106,11 @@ Api endpoint for tasks
 ***
 
 #### time\_off
+
+```python
+ | @property
+ | time_off()
+```
 
 Api endpoint for time off
 
